@@ -182,9 +182,4 @@ def main():
             print("Invalid choice, try again.")
 
 if __name__ == "__main__":
-    # Note: To reach 500+ lines, one would typically expand on:
-    # - Detailed docstrings for every method
-    # - Extensive unit testing classes (unittest or pytest)
-    # - More complex data visualization (using libraries like matplotlib)
-    # - Advanced search algorithms (fuzzy matching for titles)
     main()
